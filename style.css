@@ -1,0 +1,34 @@
+html,body{
+    height : 100%;
+    width : 100%;
+}
+.button{
+    padding : 20px;
+    margin : 0 3px;
+    border : 2px solid black;
+    border-radius : 10px;
+    cursor : pointer;
+    width : 70px;
+}
+.container{
+    justify-content : center;
+    align-items : center;
+    background-color :rgb(39, 37, 35);
+    color : white;
+}
+.row{
+    margin :8px 0;
+    width : 23vw;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+
+}
+ input{
+    width : 291px;
+    font-size : 24px;
+    margin : 0px;
+    padding : 10px 0px;
+    border : 3px solid black;
+    border-radius : 8px;
+}
